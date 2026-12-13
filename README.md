@@ -27,7 +27,7 @@ When a number can't be backed by a test yet, the README says so.
 People counting, doorway entry/exit counting, zone occupancy and anomaly clips for CCTV, webcams, IP/RTSP cameras and phones.
 
 - An audited rebuild of my own v1: **28 documented defects** found and fixed
-- **43–72 ms per frame** (v1: 95–232 ms) and **0.6 s** to the first useful frame (v1: 10.4 s), on a laptop RTX 3050
+- **12.0–16.9 ms per detection pass** with TensorRT in v2.2, under half of v2.0's 25.5–35.1 ms on the same test, and **0.6 s** to the first useful frame (v1: 10.4 s), on a laptop RTX 3050
 - YOLOv8 bodies fused with YOLOv8-pose head points, ByteTrack IDs, multi-threaded pipeline, REST API
 - v1 and v2 recorded running side by side on the same video
 - Detection accuracy on real footage is not benchmarked yet, and the repo says so
@@ -36,6 +36,7 @@ People counting, doorway entry/exit counting, zone occupancy and anomaly clips f
 ![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=flat-square)
 ![Tracking Systems](https://img.shields.io/badge/Tracking_Systems-555?style=flat-square)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorRT](https://img.shields.io/badge/TensorRT-76B900?style=flat-square&logo=nvidia&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
 </td>
@@ -75,7 +76,7 @@ A model that cannot run contributes nothing instead of a fake 0.5, and every res
 <td width="46%"><img src="assets/ops-platform.png" alt="Production planning calculator, company name removed"></td>
 <td>
 
-An internal system I built end to end: **141 API routes** over **43 PostgreSQL tables**, **28 schema migrations** and **254 automated tests**.
+An internal system I built end to end: **141 API routes** over **43 PostgreSQL tables**, **28 schema migrations** and **424 automated tests**.
 
 Piling and concrete-pour records, a pile quantity and cost estimator, HR and attendance, global search and a full audit trail, behind an Arabic right-to-left interface built for use on site.
 
