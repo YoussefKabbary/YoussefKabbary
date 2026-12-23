@@ -2,7 +2,7 @@
 
 ## Hi, I'm Youssef Kabbary
 
-**AI & Computer Vision Engineer** · R&D Engineer at Smart Technology, Alexandria<br>
+**AI & Computer Vision Engineer** · Alexandria, Egypt<br>
 B.Sc. Artificial Intelligence, Pharos University in Alexandria (2025)
 
 I build computer vision systems that run in real time, and I measure them before I make claims about them.<br>
