@@ -21,7 +21,7 @@ When a number can't be backed by a test yet, the README says so.
 
 <table>
 <tr>
-<td width="46%"><a href="https://github.com/YoussefKabbary/Crowd-Master-v3/releases/tag/v3.0.0"><img src="assets/crowd-master-v3.gif" alt="Crowd Master v3: a passer-by standing in is found in a crowded street, and the watchlist alarm goes up"></a></td>
+<td width="46%" valign="top"><a href="https://github.com/YoussefKabbary/Crowd-Master-v3/releases/tag/v3.0.0"><img src="assets/crowd-master-v3.gif" alt="Crowd Master v3: a passer-by standing in is found in a crowded street, and the watchlist alarm goes up"></a></td>
 <td>
 
 It raises the alarm while the camera is still running, then looks for the same person at the next camera. Eight new features on top of v2's counting and gates. It never decides: a person confirms every alert.
