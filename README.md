@@ -17,6 +17,37 @@ When a number can't be backed by a test yet, the README says so.
 
 ---
 
+### 🎯 [Crowd Master v3](https://github.com/YoussefKabbary/Crowd-Master-v3) — one photo in, one person found in a crowd, live
+
+<table>
+<tr>
+<td width="46%"><a href="https://github.com/YoussefKabbary/Crowd-Master-v3/releases/tag/v3.0.0"><img src="assets/crowd-master-v3.gif" alt="Crowd Master v3: a passer-by standing in is found in a crowded street, and the watchlist alarm goes up"></a></td>
+<td>
+
+It raises the alarm while the camera is still running, then looks for the same person at the next camera. Eight new features on top of v2's counting and gates. It never decides: a person confirms every alert.
+
+- **Faces:** all 2,600 from 30 px between the eyes matched, **0 of 81,792** comparisons with strangers accepted (ChokePoint)
+- **Camera to camera:** the right person put forward in **78–85%** of hand-overs, for people 70 px and taller
+- **Falls, running, closed areas, bags left behind** become flags to review: no false fall or running flag in 42 minutes, 13 of 16 left objects caught
+- **ByteTrack, told about the frames it skips:** runners caught at live speed rose from 0 to 5 of 12
+- **38.0 → 19.6 ms** a frame for detection with TensorRT; the whole app runs live on a 4 GB laptop GPU, which is the floor, not the ceiling
+- Not measured on any site's own camera yet, and the repo says what can still fool it
+
+**[▶ Watch the film: 94 seconds, eight new features](https://github.com/YoussefKabbary/Crowd-Master-v3/releases/tag/v3.0.0)**
+
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-555?style=flat-square)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=flat-square)
+![Face Recognition](https://img.shields.io/badge/Face_Recognition-555?style=flat-square)
+![Person Re-ID](https://img.shields.io/badge/Person_Re--ID-555?style=flat-square)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorRT](https://img.shields.io/badge/TensorRT-76B900?style=flat-square&logo=nvidia&logoColor=white)
+
+<sub>The person searched for is a passer-by standing in. Footage: University of Edinburgh LTW, Wikimedia Commons, CC BY-SA 3.0; this clip is CC BY-SA 4.0.</sub>
+
+</td>
+</tr>
+</table>
+
 ### 👥 [Crowd Master v2](https://github.com/YoussefKabbary/Crowd-Intelligence-System) — real-time crowd analytics
 
 <table>
@@ -76,7 +107,7 @@ A model that cannot run contributes nothing instead of a fake 0.5, and every res
 <td width="46%"><img src="assets/ops-platform.png" alt="Production planning calculator, company name removed"></td>
 <td>
 
-An internal system I built end to end: **141 API routes** over **43 PostgreSQL tables**, **28 schema migrations** and **424 automated tests**.
+An internal system I built end to end: **141 API routes** over **43 PostgreSQL tables**, **28 schema migrations** and **431 automated tests**.
 
 Piling and concrete-pour records, a pile quantity and cost estimator, HR and attendance, global search and a full audit trail, behind an Arabic right-to-left interface built for use on site.
 
